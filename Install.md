@@ -1,4 +1,4 @@
-Installation is pretty simple. Anyway, there are [some steps](), that need to be done on GSuite site.
+Installation is pretty simple. Best and recommended way to run application is via docker compose. There are several docker-compose.yml templates for various scenarios. Anyway, there are [some steps](GSuite-configuration), that need to be done on GSuite site, before you start installation.
 
 ## Start application
 
