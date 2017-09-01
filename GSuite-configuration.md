@@ -1,6 +1,6 @@
 ## GSuite preparation
 
-### Project creation
+### Create project
 
 1. Open [Developer console](https://console.cloud.google.com/cloud-resource-manager)
 1. Click on **Create Project**, type **Project Name** value *Account Manager* and click *s *Create**
