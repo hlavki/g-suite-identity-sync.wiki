@@ -1,11 +1,15 @@
-GSuite Identity Sychronizer synchronize accounts and groups managed by GSuite to LDAP. It can be used as authentication and authorization provider to practicaly any service that supports LDAP (e.g. [Gitlab](https://about.gitlab.com/), [Sonatype Nexus](http://www.sonatype.org/nexus/), [Artifactory](https://www.jfrog.com/artifactory/), [Jenkins](https://jenkins.io/), etc.) while user & group management is still managed by GSuite.
+G Suite Identity Sychronizer synchronize accounts and groups managed by G Suite to LDAP. It can be used as authentication and authorization provider to practicaly any service that supports LDAP (e.g. [Gitlab](https://about.gitlab.com/), [Sonatype Nexus](http://www.sonatype.org/nexus/), [Artifactory](https://www.jfrog.com/artifactory/), [Jira](https://www.atlassian.com/software/jira), etc.) while user & group management is still managed by G Suite.
 
 ## Features
 
-* Synchronize GSuite accounts or regular gmail accounts to LDAP
-* Synchronize GSuite groups to LDAP groups
+* Synchronize G Suite accounts or regular gmail accounts to LDAP
+* Synchronize G Suite groups to LDAP groups
 * Support for external users (gmail only)
-* Synchronize LDAP password to GSuite (One password for everything)
+* Synchronize LDAP password to G Suite (One password for everything)
 * Synchronize name changes to LDAP
-* Support to choose username from GSuite aliases
+* Support to choose username from G Suite aliases
 * Scheduled synchronizers (TODO)
+
+## What is this good for
+
+TODO
