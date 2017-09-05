@@ -12,4 +12,4 @@ G Suite Identity Sychronizer synchronize accounts and groups managed by G Suite 
 
 ## What is this good for
 
-TODO
+This software is good for all G Suite customers who need to use services that support only LDAP authentication or authorization, especially for software startup companies.
