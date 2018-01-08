@@ -17,8 +17,10 @@ Make sure you have [**docker**](https://docs.docker.com/engine/installation/) an
 1. Run karaf commands to set private key location and password configuration:
 
 ```
-config:property-set -p eu.hlavki.identity oauth2.serviceAccount.privateKey.passphrase notasecret
-config:property-set -p eu.hlavki.identity oauth2.serviceAccount.privateKey.file /opt/karaf/etc/keystore/service-account.p12
+config:edit eu.hlavki.identity.google
+config:property-set oauth2.serviceAccount.privateKey.passphrase notasecret
+config:property-set oauth2.serviceAccount.privateKey.file /opt/karaf/etc/keystore/service-account.p12
+config:update
 ```
 
 ### Application test
