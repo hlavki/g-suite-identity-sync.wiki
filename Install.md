@@ -13,7 +13,7 @@ Make sure you have [**docker**](https://docs.docker.com/engine/installation/) an
 
 1. Copy private key to configuration `docker cp ./service-account.p12 accountmanager_account_1:/opt/karaf/etc/keystore/`
 1. Run command `ssh karaf@localhost -p 8101` or use putty (password is `karaf`). Karaf console will open.
-1. To list all configuration properties run `config:list "(service.pid=eu.hlavki.identity)"`
+1. To list all configuration properties run `config:list "(service.pid=eu.hlavki.identity*)"`
 1. Run karaf commands to set private key location and password configuration:
 
 ```
