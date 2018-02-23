@@ -2,7 +2,7 @@ Installation is pretty simple. Best and recommended way to run application is vi
 
 ## Start application
 
-Make sure you have [**docker**](https://docs.docker.com/engine/installation/) and [**docker compose**](https://docs.docker.com/compose/install/).
+Make sure you have installed [**docker**](https://docs.docker.com/engine/installation/) and [**docker compose**](https://docs.docker.com/compose/install/).
 
 1. Download [docker-compose.yml](https://raw.githubusercontent.com/hlavki/gsuite-identity-sync/master/docker-compose.yml) for latest release.
 1. Rename downloaded p12 file to `service-account.p12` and move it to same directory as docker-compose.yml
