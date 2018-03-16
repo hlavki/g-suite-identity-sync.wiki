@@ -26,4 +26,4 @@ config:update
 
 ### Application test
 
-Open in browser [https://localhost:8443/](https://localhost:8181/) and click *Sign in*.
+Open in browser [https://localhost:8181/](https://localhost:8181/) and click *Sign in*.
