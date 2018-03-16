@@ -11,23 +11,16 @@ Make sure you have installed [**docker**](https://docs.docker.com/engine/install
 
 #### Configuration
 
-1. Copy private key to configuration `docker cp ./service-account.p12 accountmanager_identity_1:/opt/karaf/etc/keystore/`
+1. Copy private key to configuration `docker cp ./service-account.p12 accountmanager_identity_1:/opt/karaf/etc/identity/`
 1. Run command `ssh karaf@localhost -p 8101` or use putty (password is `karaf`). Karaf console will open.
 1. To list all configuration properties run `config:list "(service.pid=eu.hlavki.identity*)"`
 1. Run karaf commands to set private key location and password configuration:
 
-for 0.2.x version:
-```
-config:edit eu.hlavki.identity
-config:property-set oauth2.serviceAccount.privateKey.passphrase notasecret
-config:property-set oauth2.serviceAccount.privateKey.file /opt/karaf/etc/keystore/service-account.p12
-config:update
-```
 for 0.3.x version:
 ```
 config:edit eu.hlavki.identity.google
 config:property-set oauth2.serviceAccount.privateKey.passphrase notasecret
-config:property-set oauth2.serviceAccount.privateKey.file /opt/karaf/etc/keystore/service-account.p12
+config:property-set oauth2.serviceAccount.privateKey.file /opt/karaf/etc/identity/service-account.p12
 config:update
 ```
 
