@@ -27,7 +27,7 @@
 1. Write e.g. *"Account manager client"* into *Name*
 1. Field *Authorized JavaScript origins* leave empty
 1. Field *Authorized redirect URIs* fill with
-    - `https://localhost:8443/cxf/oidc/rp/complete`
+    - `http://localhost:8181/cxf/oidc/rp/complete`
 1. Click **Create** and save client ID and client secret.
 
 ### Craete Service account and permissions
