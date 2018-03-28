@@ -27,4 +27,4 @@ Make sure you have installed [**docker**](https://docs.docker.com/engine/install
 
 ### Application test
 
-Open in browser [https://localhost:8181/](https://localhost:8181/) and click *Sign in*.
+Open in browser [http://localhost:8181/](http://localhost:8181/) and click *Sign in*.
