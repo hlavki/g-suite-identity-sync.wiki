@@ -14,7 +14,7 @@ Make sure you have installed [**docker**](https://docs.docker.com/engine/install
 1. Copy private key to configuration `docker cp ./service-account.p12 accountmanager_identity_1:/opt/karaf/etc/identity/`
 1. To list all configuration properties run `docker-compose exec identity
    ```
-   /opt/karaf/bin/client config:list "(service.pid=eu.hlavki.identity*)"'`
+   /opt/karaf/bin/client 'config:list "(service.pid=eu.hlavki.identity*)"'
    ```
 1. On host computer create file `configure.cmd` with content:
    ```
