@@ -12,7 +12,7 @@
 1. Open APIs & Services -> [Library](https://console.cloud.google.com/apis/library)
 1. Make sure *Account Manager* project is selected.
 1. Search for *Google People API* and then click to **Enable**
-1. Repeat previous step with *Google+ API* and *Admin SDK*
+1. Repeat previous step with *Admin SDK*
 
 ### Create OAuth Consent Screen
 
