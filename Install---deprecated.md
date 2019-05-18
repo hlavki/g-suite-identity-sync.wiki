@@ -1,4 +1,6 @@
-Installation is pretty simple. Best and recommended way to run application is via docker compose. There are several docker-compose.yml templates for various scenarios. Anyway, there are [some steps](GSuite-configuration), that need to be done on GSuite site, before you start installation.
+**Deprecated. Use [Install](Install) page for current version**
+
+Installation is pretty simple. Best and recommended way to run application is via docker compose. There are several docker-compose.yml templates for various scenarios. Anyway, there are [some steps](GSuite-configuration-deprecated), that need to be done on GSuite site, before you start installation.
 
 ## Start application
 
