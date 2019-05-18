@@ -1,3 +1,5 @@
+**Deprecated. Use [GSuite configuration](GSuite-configuration) page for current version**
+
 ## GSuite preparation
 
 ### Create project
