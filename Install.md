@@ -17,6 +17,7 @@ Make sure you have installed [**docker**](https://docs.docker.com/engine/install
 
 #### Configuration
 
+1. Login to [G Suite admin console](https://admin.google.com) and create `identity.admins` group. Then add your account to this group. Note: This account has to be also G Suite administrator.
 1. Open URL http://localhost:8181 and sign in using account with G Suite admin access. Check if domain and username is correct and paste service account JSON obtained from Google cloud console then click Setup button.
 
 ### Application test
