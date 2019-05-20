@@ -42,4 +42,4 @@
 1. According to the [instructions](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) delegate these permissions
     - `https://www.googleapis.com/auth/admin.directory.group.readonly` - Scope for only retrieving group, group alias, and member information.
     - `https://www.googleapis.com/auth/admin.directory.user` - Global scope for access to all user and user alias operations. (To synchronize password to GSuite)
-    - https://www.googleapis.com/auth/admin.reports.audit.readonly (Push notifications)
+    - `https://www.googleapis.com/auth/admin.reports.audit.readonly` (Push notifications)
