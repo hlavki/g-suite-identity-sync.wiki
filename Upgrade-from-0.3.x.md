@@ -7,8 +7,7 @@ You have to do these steps:
    docker-compose stop identity
    docker-compose rm identity
    ```
-1. Find and remove `identity-config` volume:
-   **Don't remove LDAP volumes!!!**
+1. Find and remove `identity-config` volume (**Don't remove LDAP volumes!!!**):
    ```bash
    docker volume ls
       DRIVER              VOLUME NAME
