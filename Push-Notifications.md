@@ -1,6 +1,6 @@
-From version 0.4.0 of G Suite identity sync you can use push notifications, which means you can be instantly notified about changes in G Suite admin console.
+From version 0.4.0 of G Suite identity synchronizer you can use push notifications, which means you can be instantly notified about changes in G Suite admin console.
 
-You have follow these steps to make it work. Let's say your G Suite identity synchronizer listen on https://accounts.company.com:
+You have to follow these steps to make it work. Let's say this application listen on [https://accounts.company.com](https://accounts.company.com):
 
 1. [Register](https://developers.google.com/admin-sdk/reports/v1/guides/push#registering-your-domain) domain `accounts.company.com`. 
 1. Login to G Suite identity synchronizer with admin account, then `Menu` -> `Settings` and check if endpoint is set to `accounts.company.com` and then press `Enable` button. 
