@@ -6,4 +6,6 @@ docker-compose exec identity /opt/karaf/bin/client \
     'config:edit eu.hlavki.identity.ldap; config:property-set ldap.users.dnAttr cn; config:update'
 ```
 
+This feature is supported in version `0.4.7` and higher
+
 **! Please note that this feature is not tested, so please create new issue if you find bug**
